@@ -4834,5 +4834,191 @@
         "change_pct": 0.0
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "updated_at": "2026-12-01T17:28:11+00:00",
+    "stocks": [
+      {
+        "ticker": "SGE.L",
+        "name": "Sage Group",
+        "price_gbp": 11.445,
+        "change_pct": -0.392
+      },
+      {
+        "ticker": "CCC.L",
+        "name": "Computacenter",
+        "price_gbp": 43.94,
+        "change_pct": 0.734
+      },
+      {
+        "ticker": "SCT.L",
+        "name": "Softcat",
+        "price_gbp": 15.63,
+        "change_pct": -0.762
+      },
+      {
+        "ticker": "KNOS.L",
+        "name": "Kainos Group",
+        "price_gbp": 9.865,
+        "change_pct": -2.808
+      },
+      {
+        "ticker": "BYIT.L",
+        "name": "Bytes Technology Group",
+        "price_gbp": 4.09,
+        "change_pct": -1.871
+      },
+      {
+        "ticker": "RPI.L",
+        "name": "Raspberry Pi Holdings",
+        "price_gbp": 4.954,
+        "change_pct": -0.482
+      },
+      {
+        "ticker": "OXIG.L",
+        "name": "Oxford Instruments",
+        "price_gbp": 26.12,
+        "change_pct": 1.793
+      },
+      {
+        "ticker": "RSW.L",
+        "name": "Renishaw",
+        "price_gbp": 46.42,
+        "change_pct": 0.259
+      },
+      {
+        "ticker": "TRCS.L",
+        "name": "Tracsis",
+        "price_gbp": 3.425,
+        "change_pct": 0.735
+      },
+      {
+        "ticker": "IQE.L",
+        "name": "IQE",
+        "price_gbp": 0.2915,
+        "change_pct": 3.737
+      },
+      {
+        "ticker": "OMG.L",
+        "name": "Oxford Metrics",
+        "price_gbp": 0.36,
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "DOTD.L",
+        "name": "dotdigital Group",
+        "price_gbp": 0.535,
+        "change_pct": -2.015
+      },
+      {
+        "ticker": "MIDW.L",
+        "name": "Midwich Group",
+        "price_gbp": 1.44,
+        "change_pct": 1.408
+      },
+      {
+        "ticker": "BGO.L",
+        "name": "Bango",
+        "price_gbp": 0.84,
+        "change_pct": -1.176
+      },
+      {
+        "ticker": "ACSO.L",
+        "name": "accesso Technology Group",
+        "price_gbp": 3.68,
+        "change_pct": -0.406
+      },
+      {
+        "ticker": "TIG.L",
+        "name": "Team Internet Group",
+        "price_gbp": 0.348,
+        "change_pct": 0.87
+      },
+      {
+        "ticker": "NET.L",
+        "name": "Netcall",
+        "price_gbp": 1.405,
+        "change_pct": 0.717
+      },
+      {
+        "ticker": "FTC.L",
+        "name": "Filtronic",
+        "price_gbp": 2.4,
+        "change_pct": 3.448
+      },
+      {
+        "ticker": "CNC.L",
+        "name": "Concurrent Technologies",
+        "price_gbp": 2.85,
+        "change_pct": 2.703
+      },
+      {
+        "ticker": "VLX.L",
+        "name": "Volex",
+        "price_gbp": 4.92,
+        "change_pct": 0.408
+      },
+      {
+        "ticker": "TTG.L",
+        "name": "TT Electronics",
+        "price_gbp": 1.79,
+        "change_pct": -0.996
+      },
+      {
+        "ticker": "CWR.L",
+        "name": "Ceres Power",
+        "price_gbp": 2.598,
+        "change_pct": 5.61
+      },
+      {
+        "ticker": "ITM.L",
+        "name": "ITM Power",
+        "price_gbp": 0.6505,
+        "change_pct": 0.308
+      },
+      {
+        "ticker": "ONT.L",
+        "name": "Oxford Nanopore Technologies",
+        "price_gbp": 2.136,
+        "change_pct": 6.693
+      },
+      {
+        "ticker": "CRW.L",
+        "name": "Craneware",
+        "price_gbp": 10.62,
+        "change_pct": -0.562
+      },
+      {
+        "ticker": "SRT.L",
+        "name": "SRT Marine Systems",
+        "price_gbp": 0.665,
+        "change_pct": -5.0
+      },
+      {
+        "ticker": "GAMA.L",
+        "name": "Gamma Communications",
+        "price_gbp": 11.1,
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "GBG.L",
+        "name": "GB Group",
+        "price_gbp": 1.372,
+        "change_pct": -0.435
+      },
+      {
+        "ticker": "NCC.L",
+        "name": "NCC Group",
+        "price_gbp": 1.518,
+        "change_pct": -1.684
+      },
+      {
+        "ticker": "ELCO.L",
+        "name": "Eleco",
+        "price_gbp": 2.34,
+        "change_pct": 0.0
+      }
+    ]
   }
 ]
