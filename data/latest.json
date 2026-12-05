@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-03T17:27:19+00:00",
+  "updated_at": "2026-12-05T00:56:19+00:00",
   "market": "London Stock Exchange",
-  "ai_summary": "Verified strongest riser: TT Electronics (TTG.L) +24.590%.\nVerified strongest faller: Oxford Nanopore Technologies (ONT.L) -3.169%.\nThis is a watchlist snapshot, not investment advice.",
-  "summary_source": "Python fallback (<urlopen error [WinError 10061] No connection could be made because the target machine actively refu)",
+  "ai_summary": "- Strongest riser: TT Electronics (TTG.L), +24.590%.\n- Strongest faller: Oxford Nanopore Technologies (ONT.L), -3.169%.\n- Valid share records: 30. (Note: This is not investment advice.)\n\nVerified strongest riser: TT Electronics (TTG.L) +24.590%.\nVerified strongest faller: Oxford Nanopore Technologies (ONT.L) -3.169%.\nThis is a watchlist snapshot, not investment advice.",
+  "summary_source": "Local Ollama model: granite4:3b",
   "note": "30 of 31 quotes retrieved. Prices are daily closing data and may be delayed. Not investment advice.",
   "stocks": [
     {
