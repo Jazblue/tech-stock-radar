@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-24T21:25:55+00:00",
+  "updated_at": "2026-12-25T23:37:52+00:00",
   "market": "London Stock Exchange",
-  "ai_summary": "- Strongest riser: IQE (IQE.L), +5.107%.\n- Strongest faller: accesso Technology Group (ACSO.L), -1.397%.\n- Valid share records: 29. (Note: This is not investment advice.)\n\nVerified strongest riser: IQE (IQE.L) +5.107%.\nVerified strongest faller: accesso Technology Group (ACSO.L) -1.397%.\nThis is a watchlist snapshot, not investment advice.",
-  "summary_source": "Local Ollama model: granite4:3b",
+  "ai_summary": "Verified strongest riser: IQE (IQE.L) +5.107%.\nVerified strongest faller: accesso Technology Group (ACSO.L) -1.397%.\nThis is a watchlist snapshot, not investment advice.",
+  "summary_source": "Python fallback (timed out)",
   "note": "29 of 31 quotes retrieved. Prices are daily closing data and may be delayed. Not investment advice.",
   "stocks": [
     {
