@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-25T23:37:52+00:00",
+  "updated_at": "2026-12-28T17:29:44+00:00",
   "market": "London Stock Exchange",
-  "ai_summary": "Verified strongest riser: IQE (IQE.L) +5.107%.\nVerified strongest faller: accesso Technology Group (ACSO.L) -1.397%.\nThis is a watchlist snapshot, not investment advice.",
-  "summary_source": "Python fallback (timed out)",
+  "ai_summary": "- Strongest riser: IQE (IQE.L), +5.107%.\n- Strongest faller: accesso Technology Group (ACSO.L), -1.397%.\n- Valid share records: 29. (Note: This is not investment advice.)\n\nVerified strongest riser: IQE (IQE.L) +5.107%.\nVerified strongest faller: accesso Technology Group (ACSO.L) -1.397%.\nThis is a watchlist snapshot, not investment advice.",
+  "summary_source": "Local Ollama model: granite4:3b",
   "note": "29 of 31 quotes retrieved. Prices are daily closing data and may be delayed. Not investment advice.",
   "stocks": [
     {
@@ -298,9 +298,9 @@
       "name": "Oxford Nanopore Technologies",
       "sector": "DNA sequencing technology",
       "price_gbp": 2.228,
-      "change_pct": 0.723,
-      "previous_close_gbp": 2.212,
-      "quote_date": "2026-12-24",
+      "change_pct": 0.0,
+      "previous_close_gbp": 2.228,
+      "quote_date": "2026-12-28",
       "status": "ok",
       "error": null,
       "currency_source": "GBp"
@@ -346,9 +346,9 @@
       "name": "GB Group",
       "sector": "Identity verification software",
       "price_gbp": 1.542,
-      "change_pct": 0.653,
-      "previous_close_gbp": 1.532,
-      "quote_date": "2026-12-24",
+      "change_pct": 0.0,
+      "previous_close_gbp": 1.542,
+      "quote_date": "2026-12-28",
       "status": "ok",
       "error": null,
       "currency_source": "GBp"
